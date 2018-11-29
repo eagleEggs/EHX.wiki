@@ -8,8 +8,6 @@ You do not need python to use this application if using the [Release Package](ht
 
 [Setup](https://github.com/eagleEggs/EHX/wiki/Setup)<br>
 [How to Use](https://github.com/eagleEggs/EHX/wiki/HowToUse)
-
 [Official Documentation (PDF)](https://github.com/eagleEggs/EHX/blob/master/EHX_1.0_Documentation.pdf)
-
 [Official Releases](https://github.com/eagleEggs/EHX/releases)<br>
 [Selenium Drivers](http://selenium-release.storage.googleapis.com/index.html)
